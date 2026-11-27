@@ -23,4 +23,3 @@ Comparing **Exact Tanimoto Gaussian Process**, **5-Model Deep Ensemble**, and **
 
 ## Plots
 - `results/uq_cliff_analysis.png`: Mean uncertainty on cliff vs. non-cliff molecules and error-vs-rejection sparsification curves.
-- `results/top_cliff_errors_grid.png`: Highest-error activity cliff test molecules with true vs. predicted $pIC_{50}$ and uncertainties.
